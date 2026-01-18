@@ -68,7 +68,7 @@ export default function UserDashboardPage() {
 
         {/* Quick Stats */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
-          <Card className="bg-gradient-to-br from-primary/5 to-primary/10 border-primary/20">
+          <Card className="bg-linear-to-br from-primary/5 to-primary/10 border-primary/20">
             <CardContent className="pt-6">
               <div className="flex items-center gap-4">
                 <div className="p-3 bg-primary/10 rounded-xl">
@@ -82,7 +82,7 @@ export default function UserDashboardPage() {
             </CardContent>
           </Card>
 
-          <Card className="bg-gradient-to-br from-accent to-accent/50">
+          <Card className="bg-linear-to-br from-accent to-accent/50">
             <CardContent className="pt-6">
               <div className="flex items-center gap-4">
                 <div className="p-3 bg-primary/10 rounded-xl">
@@ -100,7 +100,7 @@ export default function UserDashboardPage() {
             </CardContent>
           </Card>
 
-          <Card className="bg-gradient-to-br from-success/5 to-success/10 border-success/20">
+          <Card className="bg-linear-to-br from-success/5 to-success/10 border-success/20">
             <CardContent className="pt-6">
               <div className="flex items-center gap-4">
                 <div className="p-3 bg-success/10 rounded-xl">
